@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocs=self.webpackChunkdocs||[]).push([[2526],{1546:n=>{n.exports=JSON.parse('{"tags":[{"label":"Announcement","permalink":"/react-native-neo-ui/docs/blog/tags/announcement","description":"Important announcements and updates","count":1}]}')}}]);

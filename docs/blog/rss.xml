@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Neo UI Blog</title>
+        <link>https://joe-moussally.github.io/react-native-neo-ui/docs/blog</link>
+        <description>Neo UI Blog</description>
+        <lastBuildDate>Sat, 25 Jan 2025 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[Blog Coming Soon]]></title>
+            <link>https://joe-moussally.github.io/react-native-neo-ui/docs/blog/coming-soon</link>
+            <guid>https://joe-moussally.github.io/react-native-neo-ui/docs/blog/coming-soon</guid>
+            <pubDate>Sat, 25 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[Our blog section is under development]]></description>
+            <content:encoded><![CDATA[<p>We're working hard to bring you valuable content about React Native development, UI/UX best practices, and @joe111/neo-ui updates.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="what-to-expect">What to Expect<a href="https://joe-moussally.github.io/react-native-neo-ui/docs/blog/coming-soon#what-to-expect" class="hash-link" aria-label="Direct link to What to Expect" title="Direct link to What to Expect">​</a></h2>
+<ul>
+<li><strong>Component Deep Dives</strong> - Detailed guides on using our components</li>
+<li><strong>Best Practices</strong> - React Native development tips and tricks</li>
+<li><strong>Updates &amp; Releases</strong> - Latest features and improvements</li>
+<li><strong>Community Spotlights</strong> - Showcasing amazing projects built with neo-ui</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="stay-updated">Stay Updated<a href="https://joe-moussally.github.io/react-native-neo-ui/docs/blog/coming-soon#stay-updated" class="hash-link" aria-label="Direct link to Stay Updated" title="Direct link to Stay Updated">​</a></h2>
+<p>In the meantime, check out our:</p>
+<ul>
+<li>📚 <a href="https://joe-moussally.github.io/react-native-neo-ui/docs/docs/intro">Documentation</a></li>
+<li>🚀 <a href="https://joe-moussally.github.io/react-native-neo-ui/docs/docs/getting-started">Getting Started Guide</a></li>
+<li>🧩 <a href="https://joe-moussally.github.io/react-native-neo-ui/docs/docs/components/button">Component Library</a></li>
+<li>💬 <a href="https://github.com/Joe-Moussally/react-native-neo-ui/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></li>
+</ul>
+<hr>
+<p><em>We'll be launching our blog soon with exciting content for the React Native community!</em></p>]]></content:encoded>
+            <category>Announcement</category>
+        </item>
+    </channel>
+</rss>

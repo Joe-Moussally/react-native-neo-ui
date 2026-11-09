@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocs=self.webpackChunkdocs||[]).push([[7472],{5513:e=>{e.exports=JSON.parse('{"title":"Recent posts","items":[{"title":"Blog Coming Soon","permalink":"/react-native-neo-ui/docs/blog/coming-soon","unlisted":false,"date":"2025-01-25T00:00:00.000Z"}]}')}}]);

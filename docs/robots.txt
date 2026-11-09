@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+# Specific bot instructions
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+# Disallow unnecessary paths
+Disallow: /.docusaurus/
+Disallow: /node_modules/
+Disallow: /build/
+Disallow: /.git/
+Disallow: /src/
+Disallow: /*.json$
+
+# Allow important files
+Allow: /sitemap.xml
+Allow: /docs/
+Allow: /blog/
+
+# Sitemap location
+Sitemap: https://docs.neo-ui.dev/sitemap.xml 
